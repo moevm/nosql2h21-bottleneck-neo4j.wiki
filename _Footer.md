@@ -1,0 +1,1 @@
+![](https://github.com/moevm/nosql2h21-bottleneck-neo4j/blob/main/models/ui_model.png?raw=true)
